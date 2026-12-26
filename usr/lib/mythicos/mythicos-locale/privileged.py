@@ -32,31 +32,40 @@ def apt_run(action, packages, progress, confirm, done):
     def fail(error):
         end(False, str(error))
 
+    def start(trans):
+        try:
+            trans.set_debconf_frontend("gnome")
+            # au-delà de 100, aptkit signale une progression inconnue
+            trans.connect("progress-changed", lambda t, p: progress(p / 100) if p <= 100 else None)
+            trans.connect("finished", lambda t, state: end(state == enums.EXIT_SUCCESS))
+
+            def run():
+                trans.run(reply_handler=lambda: None, error_handler=fail)
+
+            def simulated():
+                extra = sorted({str(p) for group in trans.dependencies for p in group})
+                if extra:
+                    confirm(extra, run, lambda: end(False))
+                else:
+                    run()
+
+            if action == "update":
+                run()
+            else:
+                trans.simulate(reply_handler=simulated, error_handler=fail)
+        except Exception as e:
+            fail(e)
+
+    # Toujours en asynchrone : la forme synchrone relance la boucle principale
+    # et se bloque quand on l'appelle depuis un signal.
+    handlers = {"reply_handler": start, "error_handler": fail}
     try:
         apt = client.AptClient()
         if action == "update":
-            trans = apt.update_cache()
+            apt.update_cache(**handlers)
         elif action == "install":
-            trans = apt.install_packages(packages)
+            apt.install_packages(packages, **handlers)
         else:
-            trans = apt.remove_packages(packages)
-        trans.set_debconf_frontend("gnome")
-        trans.connect("progress-changed", lambda t, p: progress(p / 100))
-        trans.connect("finished", lambda t, state: end(state == enums.EXIT_SUCCESS))
-
-        def run():
-            trans.run(reply_handler=lambda: None, error_handler=fail)
-
-        def simulated():
-            extra = sorted({str(p) for group in trans.dependencies for p in group})
-            if extra:
-                confirm(extra, run, lambda: end(False))
-            else:
-                run()
-
-        if action == "update":
-            run()
-        else:
-            trans.simulate(reply_handler=simulated, error_handler=fail)
+            apt.remove_packages(packages, **handlers)
     except Exception as e:
         fail(e)
