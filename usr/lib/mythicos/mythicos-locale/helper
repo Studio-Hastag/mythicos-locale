@@ -1,0 +1,42 @@
+#!/usr/bin/python3 -I
+"""Helper root de mythicos-locale : ajoute ou retire une locale, rien d'autre."""
+import sys
+
+sys.path.insert(0, "/usr/lib/mythicos/mythicos-locale")
+import localegen
+
+def normalize(name):
+    return name.replace(".utf8", ".UTF-8")
+
+def supported():
+    with open("/usr/share/i18n/SUPPORTED", encoding="utf-8") as f:
+        return {p[0]: " ".join(p) for p in (l.split() for l in f)
+                if len(p) == 2 and p[1] == "UTF-8"}
+
+def system_lang():
+    for path in ("/etc/locale.conf", "/etc/default/locale"):
+        try:
+            with open(path, encoding="utf-8") as f:
+                for line in f:
+                    if line.startswith("LANG="):
+                        return normalize(line[5:].strip().strip("\"'"))
+        except FileNotFoundError:
+            pass
+    return None
+
+def main():
+    if len(sys.argv) != 3 or sys.argv[1] not in ("add", "remove"):
+        sys.exit("usage: helper add|remove <locale>")
+    action, name = sys.argv[1], normalize(sys.argv[2])
+    entries = supported()
+    if name not in entries:
+        sys.exit("locale inconnue : %r" % name)
+    if action == "add":
+        localegen.install_locale(entries[name])
+    elif name == system_lang():
+        sys.exit("impossible de retirer la langue du système")
+    else:
+        localegen.remove_locale(name)
+
+if __name__ == "__main__":
+    main()

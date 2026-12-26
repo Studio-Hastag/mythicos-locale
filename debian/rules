@@ -1,0 +1,14 @@
+#!/usr/bin/make -f
+
+%:
+	dh $@
+
+override_dh_python3:
+	dh_python3 usr/lib/mythicos/mythicos-locale
+
+execute_after_dh_install:
+	for po in po/*.po; do \
+	  lang=$$(basename $$po .po); lang=$${lang#mythicos-locale-}; \
+	  dir=debian/mythicos-locale/usr/share/locale/$$lang/LC_MESSAGES; \
+	  mkdir -p $$dir; msgfmt -o $$dir/mythicos-locale.mo $$po; \
+	done

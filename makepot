@@ -1,0 +1,2 @@
+#!/bin/sh
+xgettext --language=Python --keyword=_ --keyword=N_ -o po/mythicos-locale.pot usr/lib/mythicos/mythicos-locale/*.py

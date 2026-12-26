@@ -1,0 +1,2 @@
+#!/bin/sh
+exec /usr/lib/mythicos/mythicos-locale/mythicos-locale.py "$@"

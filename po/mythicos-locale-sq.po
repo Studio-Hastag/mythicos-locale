@@ -1,0 +1,395 @@
+# Albanian translation for linuxmint
+# Copyright (c) 2014 Rosetta Contributors and Canonical Ltd 2014
+# This file is distributed under the same license as the linuxmint package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2014.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: linuxmint\n"
+"Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
+"POT-Creation-Date: 2019-11-13 13:07+0100\n"
+"PO-Revision-Date: 2025-09-14 12:12+0000\n"
+"Last-Translator: Vilson Gjeci <vilsongjeci@gmail.com>\n"
+"Language-Team: Albanian <sq@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Launchpad-Export-Date: 2026-12-14 12:46+0000\n"
+"X-Generator: Launchpad (build f0ec40ff678377d166ab3b4f3cbe1631738a6d91)\n"
+
+#: usr/lib/linuxmint/mintlocale/add.py:43
+msgid "Add a New Language"
+msgstr "Shto një gjuhë të re"
+
+#: usr/lib/linuxmint/mintlocale/im.py:91
+msgid "Already installed"
+msgstr "Tashmë i instaluar"
+
+#: usr/lib/linuxmint/mintlocale/im.py:118
+msgid "Input Method"
+msgstr "Metoda e hyrjes"
+
+#: usr/lib/linuxmint/mintlocale/im.py:188
+msgid "XIM"
+msgstr "XIM"
+
+#: usr/lib/linuxmint/mintlocale/im.py:191
+msgid "None"
+msgstr "Asnjë"
+
+#: usr/lib/linuxmint/mintlocale/install_remove.py:71
+msgid "Install / Remove Languages"
+msgstr "Instalo / hiq gjuhë"
+
+#: usr/lib/linuxmint/mintlocale/install_remove.py:217
+msgid "Some language packs are missing"
+msgstr "Mungojnë disa paketa gjuhe"
+
+#: usr/lib/linuxmint/mintlocale/install_remove.py:221
+msgid "Fully installed"
+msgstr "E instaluar plotësisht"
+
+#: usr/lib/linuxmint/mintlocale/mintlocale.py:311
+msgid "Language Settings"
+msgstr "Parametrat e Gjuhës"
+
+#: usr/lib/linuxmint/mintlocale/mintlocale.py:332
+msgid "Apply System-Wide"
+msgstr "Aplikoja të gjithë sistemit"
+
+#: usr/lib/linuxmint/mintlocale/mintlocale.py:337
+msgid "Install / Remove Languages..."
+msgstr "Instalo / hiq gjuhë..."
+
+#: usr/lib/linuxmint/mintlocale/mintlocale.py:350
+msgid "Language"
+msgstr "Gjuha"
+
+#: usr/lib/linuxmint/mintlocale/mintlocale.py:350
+msgid "Language, interface..."
+msgstr "Gjuha, ndërfaqja..."
+
+#: usr/lib/linuxmint/mintlocale/mintlocale.py:355
+msgid "Region"
+msgstr "Krahina"
+
+#: usr/lib/linuxmint/mintlocale/mintlocale.py:355
+msgid "Numbers, currency, addresses, measurement..."
+msgstr "Numrat, valuta, adresat, njësitë matëse..."
+
+#: usr/lib/linuxmint/mintlocale/mintlocale.py:360
+msgid "Time format"
+msgstr "Formati i kohës"
+
+#: usr/lib/linuxmint/mintlocale/mintlocale.py:360
+msgid "Date and time..."
+msgstr "Data dhe ora..."
+
+#: usr/lib/linuxmint/mintlocale/mintlocale.py:477
+#: usr/lib/linuxmint/mintlocale/mintlocale.py:478
+#: usr/lib/linuxmint/mintlocale/mintlocale.py:479
+msgid "No locale defined"
+msgstr "Nuk ka vendndodhje të përcaktuar"
+
+#: usr/lib/linuxmint/mintlocale/mintlocale.py:566
+msgid "Language:"
+msgstr "Gjuha:"
+
+#: usr/lib/linuxmint/mintlocale/mintlocale.py:567
+msgid "Region:"
+msgstr "Rajoni:"
+
+#: usr/lib/linuxmint/mintlocale/mintlocale.py:568
+msgid "Time format:"
+msgstr "Formati i kohës:"
+
+#: usr/lib/linuxmint/mintlocale/mintlocale.py:569
+msgid "System locale"
+msgstr "Lokalizimi dhe sistemi"
+
+#: usr/lib/linuxmint/mintlocale/mintlocale.py:573
+msgid "Language support"
+msgstr "Mbështetja gjuhësore"
+
+#: usr/lib/linuxmint/mintlocale/mintlocale.py:573
+#, python-format
+msgid "%d language installed"
+msgid_plural "%d languages installed"
+msgstr[0] "%d gjuhë e instaluar"
+msgstr[1] "%d gjuhë e instaluar"
+
+#: usr/share/linuxmint/mintlocale/add.ui.h:1
+msgid "Cancel"
+msgstr "Anulo"
+
+#: usr/share/linuxmint/mintlocale/add.ui.h:2
+#: usr/share/linuxmint/mintlocale/im.ui.h:8
+msgid "Install"
+msgstr "Instalo"
+
+#: usr/share/linuxmint/mintlocale/add.ui.h:3
+msgid "Install the selected language"
+msgstr "Instaloni gjuhën e përzgjedhur"
+
+#: usr/share/linuxmint/mintlocale/im.ui.h:1
+msgid "Input method framework:"
+msgstr "Korniza e udhës së hyrjes:"
+
+#: usr/share/linuxmint/mintlocale/im.ui.h:2
+msgid "Welcome"
+msgstr "Mirë se vini"
+
+#: usr/share/linuxmint/mintlocale/im.ui.h:3
+msgid ""
+"Input methods are used to write symbols and characters which are not present "
+"on the keyboard. They are useful to write in Chinese, Japanese, Korean, "
+"Thai, Vietnamese..."
+msgstr ""
+"Metodat e hyrjes përdoren për të shkruar simbole dhe karaktere që nuk janë "
+"të pranishme në tastierë. Ato janë të dobishme për të shkruar në kinezisht, "
+"japonisht, koreanisht, tajlandisht, vietnamisht..."
+
+#: usr/share/linuxmint/mintlocale/im.ui.h:4
+msgid ""
+"To add support for a particular language, select it in the sidebar and "
+"follow the instructions."
+msgstr ""
+"Për të shtuar mbështetje për një gjuhë të caktuar, zgjidheni atë në shiritin "
+"anësor dhe ndiqni udhëzimet."
+
+#: usr/share/linuxmint/mintlocale/im.ui.h:5
+msgid "Help"
+msgstr "Ndihmë"
+
+#: usr/share/linuxmint/mintlocale/im.ui.h:6
+msgid "To write in simplified Chinese follow the steps below:"
+msgstr "Për të shkruar në kinezisht të thjeshtuar, ndiqni hapat e mëposhtëm:"
+
+#: usr/share/linuxmint/mintlocale/im.ui.h:7
+msgid "- Install the language support packages: "
+msgstr "- Instaloni paketat e mbështetjes gjuhësore: "
+
+#: usr/share/linuxmint/mintlocale/im.ui.h:9
+msgid "- Log out and log back in."
+msgstr "- Dilni dhe hyni përsëri."
+
+#: usr/share/linuxmint/mintlocale/im.ui.h:10
+msgid ""
+"- Right-click the Fcitx applet in the system tray and choose \"Configure\"."
+msgstr ""
+"- Klikoni me të djathtën mbi aplikacionin Fcitx në tabaka e sistemit dhe "
+"zgjidhni \"Konfiguro\"."
+
+#: usr/share/linuxmint/mintlocale/im.ui.h:11
+msgid ""
+"- In the Fcitx configuration screen, add the <b>Pinyin</b> input method "
+"(uncheck \"Only Show Current Language\" if necessary)."
+msgstr ""
+"- Në ekranin e konfigurimit të Fcitx, shtoni metodën e hyrjes <b>Pinyin</b> "
+"(çaktivizoni zgjedhjen \"Shfaq vetëm gjuhën aktuale\" nëse është e "
+"nevojshme)."
+
+#: usr/share/linuxmint/mintlocale/im.ui.h:12
+msgid "- Switch between input methods with <b>Ctrl+Space</b>."
+msgstr "- Kaloni midis metodave të hyrjes me <b>Ctrl+Hapësirë</b>."
+
+#: usr/share/linuxmint/mintlocale/im.ui.h:13
+msgid "- Change the input method framework to <b>Fcitx</b>."
+msgstr "- Ndrysho kornizën e metodës së hyrjes në <b>Fcitx</b>."
+
+#: usr/share/linuxmint/mintlocale/im.ui.h:14
+msgid "Note: SunPinyin can also be used (either with Fcitx or IBus)."
+msgstr "Shënim: Mund të përdoret edhe SunPinyin (ose me Fcitx ose IBus)."
+
+#: usr/share/linuxmint/mintlocale/im.ui.h:15
+msgid "Simplified Chinese"
+msgstr "Kinezisht e thjeshtuar"
+
+#: usr/share/linuxmint/mintlocale/im.ui.h:16
+msgid "To write in traditional Chinese follow the steps below:"
+msgstr ""
+"Për të shkruar në gjuhën kineze tradicionale, ndiqni hapat e mëposhtëm:"
+
+#: usr/share/linuxmint/mintlocale/im.ui.h:17
+msgid "Note: Chewing can also be used (either with Fcitx or IBus)."
+msgstr "Shënim: Mund të përdoret edhe përtypja (ose me Fcitx ose IBus)."
+
+#: usr/share/linuxmint/mintlocale/im.ui.h:18
+msgid "Traditional Chinese"
+msgstr "Kinezishtja Tradicionale"
+
+#: usr/share/linuxmint/mintlocale/im.ui.h:19
+msgid "To write in Hiragana, Katakana and Kanji follow the steps below:"
+msgstr ""
+"Për të shkruar në Hiragana, Katakana dhe Kanji, ndiqni hapat më poshtë:"
+
+#: usr/share/linuxmint/mintlocale/im.ui.h:20
+msgid ""
+"- In the Fcitx configuration screen, add the <b>Mozc</b> input method "
+"(uncheck \"Only Show Current Language\" if necessary)."
+msgstr ""
+"- Në ekranin e konfigurimit të Fcitx, shtoni metodën e hyrjes <b>Mozc</b> "
+"(çaktivizoni zgjedhjen \"Shfaq vetëm gjuhën aktuale\" nëse është e "
+"nevojshme)."
+
+#: usr/share/linuxmint/mintlocale/im.ui.h:21
+msgid "Note: Mozc can also be used with the IBus input method."
+msgstr "Shënim: Mozc mund të përdoret edhe me metodën e hyrjes IBus."
+
+#: usr/share/linuxmint/mintlocale/im.ui.h:22
+msgid "Japanese"
+msgstr "Japonez"
+
+#: usr/share/linuxmint/mintlocale/im.ui.h:23
+msgid "To write in Hangul follow the steps below:"
+msgstr "Për të shkruar në Hangul, ndiqni hapat e mëposhtëm:"
+
+#: usr/share/linuxmint/mintlocale/im.ui.h:24
+msgid ""
+"- In the Fcitx configuration screen, add the <b>Hangul</b> input method "
+"(uncheck \"Only Show Current Language\" if necessary)."
+msgstr ""
+"- Në ekranin e konfigurimit të Fcitx, shtoni metodën e hyrjes <b>Hangul</b> "
+"(çaktivizoni zgjedhjen \"Shfaq vetëm gjuhën aktuale\" nëse është e "
+"nevojshme)."
+
+#: usr/share/linuxmint/mintlocale/im.ui.h:25
+msgid "Note: Hangul can also be used with the IBus input method."
+msgstr "Shënim: Hangul mund të përdoret edhe me metodën e hyrjes IBus."
+
+#: usr/share/linuxmint/mintlocale/im.ui.h:26
+msgid "Korean"
+msgstr "Koreane"
+
+#: usr/share/linuxmint/mintlocale/im.ui.h:27
+msgid "To write in Thai follow the steps below:"
+msgstr "Për të shkruar në tajlandisht, ndiqni hapat më poshtë:"
+
+#: usr/share/linuxmint/mintlocale/im.ui.h:28
+msgid ""
+"- In the Fcitx configuration screen, add the <b>Thai</b> input method "
+"(uncheck \"Only Show Current Language\" if necessary)."
+msgstr ""
+"- Në ekranin e konfigurimit të Fcitx, shtoni metodën e hyrjes "
+"<b>Tajlandisht</b> (çaktivizoni zgjedhjen \"Shfaq vetëm gjuhën aktuale\" "
+"nëse është e nevojshme)."
+
+#: usr/share/linuxmint/mintlocale/im.ui.h:29
+msgid ""
+"Note: You can also use iBus or define a Thai keyboard layout without using "
+"any input method."
+msgstr ""
+"Shënim: Mund të përdorni edhe iBus ose të përcaktoni një paraqitje të "
+"tastierës tajlandeze pa përdorur ndonjë metodë futjeje."
+
+#: usr/share/linuxmint/mintlocale/im.ui.h:30
+msgid "Thai"
+msgstr "Tajlandeze"
+
+#: usr/share/linuxmint/mintlocale/im.ui.h:31
+msgid "To write in Vietnamese follow the steps below:"
+msgstr "Për të shkruar në vietnamisht, ndiqni hapat e mëposhtëm:"
+
+#: usr/share/linuxmint/mintlocale/im.ui.h:32
+msgid ""
+"- In the Fcitx configuration screen, add the <b>Unikey</b> input method "
+"(uncheck \"Only Show Current Language\" if necessary)."
+msgstr ""
+"- Në ekranin e konfigurimit të Fcitx, shtoni metodën e hyrjes <b>Unikey</b> "
+"(çaktivizoni zgjedhjen \"Shfaq vetëm gjuhën aktuale\" nëse është e "
+"nevojshme)."
+
+#: usr/share/linuxmint/mintlocale/im.ui.h:33
+msgid "Note: Unikey can also be used with the IBus input method."
+msgstr "Shënim: Unikey mund të përdoret edhe me metodën e hyrjes IBus."
+
+#: usr/share/linuxmint/mintlocale/im.ui.h:34
+msgid "Vietnamese"
+msgstr "Vietnamez"
+
+#: usr/share/linuxmint/mintlocale/im.ui.h:35
+msgid "To write in Telugu follow the steps below:"
+msgstr "Për të shkruar në gjuhën telugu, ndiqni hapat e mëposhtëm:"
+
+#: usr/share/linuxmint/mintlocale/im.ui.h:36
+msgid "- Change the input method framework to <b>IBus</b>."
+msgstr "- Ndrysho kornizën e metodës së hyrjes në <b>IBus</b>."
+
+#: usr/share/linuxmint/mintlocale/im.ui.h:37
+msgid ""
+"- Right-click the IBus applet in the system tray and choose \"Preferences\"."
+msgstr ""
+"- Klikoni me të djathtën mbi aplikacionin IBus në tabaka e sistemit dhe "
+"zgjidhni \"Preferencat\"."
+
+#: usr/share/linuxmint/mintlocale/im.ui.h:38
+msgid ""
+"- In the IBus configuration screen, add the <b>Telugu</b> input method."
+msgstr ""
+"- Në ekranin e konfigurimit të IBus, shtoni metodën e hyrjes <b>Telugu</b>."
+
+#: usr/share/linuxmint/mintlocale/im.ui.h:39
+msgid "- Switch between input methods with <b>Super+Space</b>."
+msgstr "- Ndërro midis metodave të hyrjes me <b>Super+Hapësirë</b>."
+
+#: usr/share/linuxmint/mintlocale/im.ui.h:40
+msgid "Note: Telugu can also be used with Fcitx."
+msgstr "Shënim: Telugu mund të përdoret edhe me Fcitx."
+
+#: usr/share/linuxmint/mintlocale/im.ui.h:41
+msgid "Telugu"
+msgstr "Teluguisht"
+
+#: usr/share/linuxmint/mintlocale/install_remove.ui.h:1
+msgid ""
+"<b><small>Note: Installing or upgrading language packs can trigger the "
+"installation of additional languages</small></b>"
+msgstr ""
+"<b><small>Shënim: Instalimi ose përditësimi i paketave të gjuhës mund të "
+"shkaktojë instalimin e ndonjë gjuhe shtesë</small></b>"
+
+#: usr/share/linuxmint/mintlocale/install_remove.ui.h:2
+msgid "Add..."
+msgstr "Shto..."
+
+#: usr/share/linuxmint/mintlocale/install_remove.ui.h:3
+msgid "Add a new language"
+msgstr "Shto një gjuhë të re"
+
+#: usr/share/linuxmint/mintlocale/install_remove.ui.h:4
+msgid "Remove"
+msgstr "Hiq"
+
+#: usr/share/linuxmint/mintlocale/install_remove.ui.h:5
+msgid "Remove the selected language"
+msgstr "Hiq gjuhën e zgjedhur"
+
+#: usr/share/linuxmint/mintlocale/install_remove.ui.h:6
+msgid "Install language packs"
+msgstr "Instalo paketat e gjuhës"
+
+#: usr/share/linuxmint/mintlocale/install_remove.ui.h:7
+msgid ""
+"Install any missing language packs, translations files, dictionaries for the "
+"selected language"
+msgstr ""
+"Instalo ndonjë paketë gjuhe që mungon, skedarë të përkthimeve, fjalorë për "
+"gjuhën e zgjedhur"
+
+#: usr/share/linuxmint/mintlocale/install_remove.ui.h:8
+msgid "Close"
+msgstr "Mbyll"
+
+#: generate_desktop_files:24 generate_desktop_files:63
+#: generate_desktop_files:84
+msgid "Languages"
+msgstr "Gjuhët"
+
+#: generate_desktop_files:24 generate_desktop_files:37
+msgid "Language settings"
+msgstr "Rregullimet për gjuhën"
+
+#: generate_desktop_files:37
+msgid "Input method"
+msgstr "Metoda e hyrjes"
