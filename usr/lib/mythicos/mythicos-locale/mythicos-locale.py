@@ -1,6 +1,8 @@
 #!/usr/bin/python3
 import configparser, grp, os
 import apt_pkg
+from gi.repository import GLib
+GLib.set_prgname("org.mythicos.locale")
 import gi
 gi.require_version("Gtk", "4.0")
 gi.require_version("Adw", "1")
